@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Изменение main-ветки
+=======
+Изменения из feature-branch
+>>>>>>> feature-branch
